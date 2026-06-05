@@ -1,0 +1,7 @@
+bridge.log
+*.log
+node_modules/
+weather_output.txt
+test_req.json
+baidu_weather.png
+baidu_weather.py
